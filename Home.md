@@ -50,5 +50,7 @@ The JavaEE version is 8 and everything was built in IntelliJ Ultimate Edition.
 ### Database level
 ![Untitled Diagram](https://user-images.githubusercontent.com/23498895/65015456-eaec1780-d921-11e9-89e8-0856a087298e.png)
 ### Java Class level
-![](https://user-images.githubusercontent.com/23498895/65019324-466ed300-d92b-11e9-92fe-5c00a3cdf343.png)
+####Class Hierarchy
 ![](https://user-images.githubusercontent.com/23498895/65019314-4242b580-d92b-11e9-81bd-987297b83fa9.png)
+#### Endpoints
+![](https://user-images.githubusercontent.com/23498895/65019324-466ed300-d92b-11e9-92fe-5c00a3cdf343.png)
