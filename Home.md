@@ -47,4 +47,4 @@ We are using the [StackExchange REST API](https://api.stackexchange.com/) to ret
 The JavaEE version is 8 and everything was built in IntelliJ Ultimate Edition.  
 
 ## Data Structure
-![UML Diagram](![Untitled Diagram](https://user-images.githubusercontent.com/23498895/65015456-eaec1780-d921-11e9-89e8-0856a087298e.png))
+![Untitled Diagram](https://user-images.githubusercontent.com/23498895/65015456-eaec1780-d921-11e9-89e8-0856a087298e.png)
