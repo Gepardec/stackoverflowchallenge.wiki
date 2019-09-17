@@ -45,3 +45,6 @@ To build an Angular app with Maven we use the [maven frontend plugin](https://gi
 We are using the [StackExchange REST API](https://api.stackexchange.com/) to retrieve data of from Stack Overflow.
 
 The JavaEE version is 8 and everything was built in IntelliJ Ultimate Edition.  
+
+## Data Structure
+![UML Diagram](![Untitled Diagram](https://user-images.githubusercontent.com/23498895/65015456-eaec1780-d921-11e9-89e8-0856a087298e.png))
